@@ -10,3 +10,6 @@ Then update its "language code":
 - for Chinese language from "zh" to "zh-hans" 
 
 Save changes and then do migration in a standard way. 
+
+### Fix
+This is fixed in version 0.2
